@@ -35,6 +35,37 @@
   a {
     color: #2563eb;
   }
+  .stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 8px;
+  }
+  .store {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 170px;
+    min-height: 52px;
+    padding: 6px 18px;
+    border-radius: 10px;
+    background: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .store small {
+    font-size: 12px;
+    opacity: 0.8;
+  }
+  .store span {
+    font-size: 19px;
+    font-weight: 600;
+  }
+  .store:hover,
+  .store:focus-visible {
+    background: #2a2a2a;
+  }
 </style>
 </head>
 <body>
@@ -43,6 +74,19 @@
 <p class="updated">Bhutan's app for getting everyday tasks done</p>
 
 <p>JobaJoba connects people in Bhutan who need a task done with people nearby who are willing to do it — deliveries, queueing, repairs, cleaning and more. Agree a price, chat in the app, and pay directly when the job is done.</p>
+
+<h2 id="download">Get the app</h2>
+<p>Free on iPhone and Android.</p>
+<div class="stores">
+  <a class="store" href="https://apps.apple.com/app/id6825616864">
+    <small>Download on the</small>
+    <span>App Store</span>
+  </a>
+  <a class="store" href="https://play.google.com/store/apps/details?id=com.jobajoba.app">
+    <small>Get it on</small>
+    <span>Google Play</span>
+  </a>
+</div>
 
 <h2>Legal</h2>
 <p><a href="privacy/">Privacy Policy</a><br>
