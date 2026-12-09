@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JobaJoba: get tasks done, or get paid doing them</title>
-<meta name="description" content="Post a small job and people near you offer to do it. Or do jobs for others and earn in your free time. Anywhere in Bhutan. Free on iPhone and Android.">
+<meta name="description" content="Post a small job and people near you offer to do it. Or do jobs for others and earn in your free time. Anywhere in Bhutan. Coming soon on iPhone and Android.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jobajoba-app.github.io/">
 <meta property="og:title" content="JobaJoba: get tasks done, or get paid doing them">
-<meta property="og:description" content="Post a small job and people near you offer to do it. Anywhere in Bhutan. Free on iPhone and Android.">
+<meta property="og:description" content="Post a small job and people near you offer to do it. Anywhere in Bhutan. Coming soon on iPhone and Android.">
 <meta property="og:image" content="https://jobajoba-app.github.io/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -165,6 +165,16 @@
   .close p { margin: 6px 0 0; font-size: 16px; }
   .close .stores { margin-top: 28px; justify-content: center; }
 
+
+  /* Before launch: coming soon + TikTok instead of store badges */
+  .soon { margin-top: 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .soon-line { margin: 0; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #F1F5F9; font-size: 14px; font-weight: 600; }
+  .soon-dot { width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffffff 0, rgba(255, 255, 255, 0) 50%), #D97706; }
+  .follow { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 24px; border-radius: 14px; background: #000000; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none; transition: background-color 0.15s var(--ease), transform 0.15s var(--ease); }
+  .follow:hover { background: #1F2937; color: #ffffff; }
+  .follow:active { transform: scale(0.97); }
+  .close-cta { margin-top: 28px; display: flex; justify-content: center; }
+
   /* Footer */
   .foot { padding-top: 28px; padding-bottom: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 14px; color: var(--muted); }
   .foot nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
@@ -175,6 +185,8 @@
   /* Phones: show the store that matches the visitor's phone */
   @media (max-width: 899px) {
     .hero .stores { justify-content: center; }
+    .soon { align-items: stretch; }
+    .soon-line { align-self: center; }
     .hero .store img { height: 60px; }
     .ios .hero .store-google, .android .hero .store-apple { display: none; }
     .ios .alt-ios, .android .alt-android { display: block; text-align: center; }
@@ -192,6 +204,7 @@
     .close { margin: 0; border-radius: 28px; padding: 56px; display: flex; align-items: center; justify-content: space-between; gap: 32px; text-align: left; }
     .close-head { align-items: flex-start; }
     .close .stores { margin-top: 0; }
+    .close-cta { margin-top: 0; }
   }
 
   /* The example job plays as a loop: offers, a pick, a chat, Start, Done.
@@ -221,7 +234,7 @@
 
 <header class="wrap top">
   <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="40" height="40"><span>Joba<span class="blue">Joba</span></span></a>
-  <a class="top-link" href="#get">Get the app</a>
+  <a class="top-link" href="#get">Coming soon</a>
 </header>
 
 <main>
@@ -229,12 +242,10 @@
   <div>
     <h1 class="heading h1">Get tasks done.<br><span class="blue">Or get paid<br class="br-narrow"> doing them.</span></h1>
     <p class="lead">Post a small job and people near you offer to do it. Or do jobs for others and earn in your free time. Anywhere in Bhutan.</p>
-    <div class="stores">
-      <a class="store store-apple" href="https://apps.apple.com/app/id6825616864"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="168" height="56"></a>
-      <a class="store store-google" href="https://play.google.com/store/apps/details?id=com.jobajoba.app"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="187" height="56"></a>
+    <div class="soon">
+      <p class="soon-line"><span class="soon-dot" aria-hidden="true"></span>Coming soon on iPhone and Android</p>
+      <a class="follow" href="https://www.tiktok.com/@jobajoba.bt"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>Follow @jobajoba.bt on TikTok</a>
     </div>
-    <p class="alt alt-ios">On Android? <a href="https://play.google.com/store/apps/details?id=com.jobajoba.app">Get it on Google Play</a></p>
-    <p class="alt alt-android">On iPhone? <a href="https://apps.apple.com/app/id6825616864">Download on the App Store</a></p>
   </div>
 
   <div class="stage" aria-label="An example job, from posting to done" role="img">
@@ -338,12 +349,11 @@
   <div class="close">
     <div class="close-head">
       <img class="close-logo" src="assets/logo.png" alt="" width="88" height="88">
-      <h2 class="heading h2">Get JobaJoba</h2>
-      <p>Free on iPhone and Android.</p>
+      <h2 class="heading h2">Coming soon</h2>
+      <p>On iPhone and Android. Follow us on TikTok to hear the day it&rsquo;s out.</p>
     </div>
-    <div class="stores">
-      <a class="store" href="https://apps.apple.com/app/id6825616864"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="168" height="56"></a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.jobajoba.app"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="187" height="56"></a>
+    <div class="close-cta">
+      <a class="follow" href="https://www.tiktok.com/@jobajoba.bt"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>Follow @jobajoba.bt on TikTok</a>
     </div>
   </div>
 </section>
